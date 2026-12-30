@@ -1,4 +1,6 @@
 # Rag Context Infrastructure Planner Skill for Muse AI
+![Animated demo](demo.gif)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A RAG context infrastructure planner skill for Muse AI that plans retrieval-augmented generation as context infrastructure: ingestion, chunking, retrieval, and cited answers.
 
